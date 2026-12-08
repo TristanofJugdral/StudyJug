@@ -20,3 +20,5 @@ select{display:block;width:100%;padding:7px;border:1px solid #d8ddcf;border-radi
 #pack-name::placeholder{font-style:italic}
 
 .app-footer a{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:500}.app-footer a svg{flex:none}
+
+.pack-transfers{display:flex;gap:7px;padding:10px 0;border-bottom:1px solid #e6eadf;margin-bottom:10px}.pack-transfers button{font-size:12px;background:#f0f4e9}.danger{display:block;margin-top:16px;background:#fff0f0;border-color:#d87b7b;color:#b42323;font-weight:650}.danger:hover{background:#ffe0e0}.entry-toggle{display:block;width:100%;padding:11px;background:#d9f79b;border:1px solid #8cba43;font-size:14px;text-align:left;box-shadow:0 1px 2px #26331310}.entry-form{border-left:4px solid #8cba43}.destination-wrap{display:flex;align-items:center;gap:9px}.destination-dot{width:12px;height:12px;border-radius:50%;flex:none;border:1px solid #0002}.destination-wrap select{flex:1;min-width:0}.app-footer{flex-wrap:wrap;gap:6px}.app-version{width:100%;text-align:right;font-size:10px;color:#77816f}

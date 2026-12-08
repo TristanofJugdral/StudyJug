@@ -1,4 +1,4 @@
-StudyJug 1.2.3
+StudyJug 1.2.5
 
 INSTALL
 1. Open chrome://extensions in Chrome.
